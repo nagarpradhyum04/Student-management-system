@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AIRA — AI-Powered Smart Attendance & Student Monitoring System
 
 **SIH Problem Statement PS25216 · Minor Project**
@@ -94,3 +95,6 @@ AIRA/
 │   └── scripts/build-apk.sh
 └── docs/
 ```
+=======
+# Student-management-system
+>>>>>>> 88b3bad881d846dd5c3d8297029b8d1fd391acb6
