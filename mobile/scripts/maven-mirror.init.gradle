@@ -1,0 +1,17 @@
+// Optional Gradle init script: resolve Maven Central artifacts from Google's
+// mirror first. Useful when repo.maven.apache.org rate-limits (HTTP 429).
+//   ./gradlew assembleRelease --init-script ../scripts/maven-mirror.init.gradle
+def MIRROR = 'https://maven-central.storage-download.googleapis.com/maven2/'
+def addMirror = { handler ->
+    def repo = handler.maven { url MIRROR; name 'GoogleMavenCentralMirror' }
+    handler.remove(repo)
+    handler.addFirst(repo)
+}
+settingsEvaluated { settings ->
+    addMirror(settings.pluginManagement.repositories)
+    addMirror(settings.dependencyResolutionManagement.repositories)
+}
+allprojects {
+    buildscript { addMirror(repositories) }
+    addMirror(repositories)
+}

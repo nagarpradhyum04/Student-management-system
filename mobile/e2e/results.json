@@ -1,0 +1,205 @@
+{
+  "app": "http://localhost:8081",
+  "api": "http://localhost:8000",
+  "finished": "2026-12-02T13:38:36.501Z",
+  "passed": 39,
+  "failed": 0,
+  "results": [
+    {
+      "step": "splash screen renders",
+      "status": "PASS",
+      "ms": 577
+    },
+    {
+      "step": "onboarding 3 slides then role selection",
+      "status": "PASS",
+      "ms": 2564
+    },
+    {
+      "step": "login form validation",
+      "status": "PASS",
+      "ms": 766
+    },
+    {
+      "step": "wrong password shows server error",
+      "status": "PASS",
+      "ms": 938
+    },
+    {
+      "step": "registration: client validation + create student",
+      "status": "PASS",
+      "ms": 1487
+    },
+    {
+      "step": "duplicate registration rejected by server",
+      "status": "PASS",
+      "ms": 464
+    },
+    {
+      "step": "forgot password: OTP reset then login with new password",
+      "status": "PASS",
+      "ms": 9985
+    },
+    {
+      "step": "role mismatch is rejected (student logging in as teacher)",
+      "status": "PASS",
+      "ms": 2373
+    },
+    {
+      "step": "pending teacher cannot log in",
+      "status": "PASS",
+      "ms": 2361
+    },
+    {
+      "step": "student dashboard with real data + AI risk",
+      "status": "PASS",
+      "ms": 6266
+    },
+    {
+      "step": "student attendance + course history",
+      "status": "PASS",
+      "ms": 1263
+    },
+    {
+      "step": "face enrolment rejects group photo, accepts real face",
+      "status": "PASS",
+      "ms": 1330
+    },
+    {
+      "step": "leave request with validation",
+      "status": "PASS",
+      "ms": 4334
+    },
+    {
+      "step": "second student enrols face (Diya)",
+      "status": "PASS",
+      "ms": 2707
+    },
+    {
+      "step": "teacher dashboard",
+      "status": "PASS",
+      "ms": 6290
+    },
+    {
+      "step": "course detail: students / analytics / sessions tabs",
+      "status": "PASS",
+      "ms": 1306
+    },
+    {
+      "step": "start session (CS301) and see check-in code",
+      "status": "PASS",
+      "ms": 4546
+    },
+    {
+      "step": "AI class photo recognises enrolled students (real model)",
+      "status": "PASS",
+      "ms": 929
+    },
+    {
+      "step": "manual marking + filters",
+      "status": "PASS",
+      "ms": 4299
+    },
+    {
+      "step": "end session → auto-absent + notifications",
+      "status": "PASS",
+      "ms": 4542
+    },
+    {
+      "step": "start CS302 session for student self check-in",
+      "status": "PASS",
+      "ms": 468
+    },
+    {
+      "step": "at-risk (ML) list",
+      "status": "PASS",
+      "ms": 4093
+    },
+    {
+      "step": "leave approval",
+      "status": "PASS",
+      "ms": 730
+    },
+    {
+      "step": "send notice to course",
+      "status": "PASS",
+      "ms": 398
+    },
+    {
+      "step": "proxy attempt: wrong face is rejected",
+      "status": "PASS",
+      "ms": 6612
+    },
+    {
+      "step": "genuine selfie check-in succeeds",
+      "status": "PASS",
+      "ms": 11122
+    },
+    {
+      "step": "student notifications (notice, leave approved)",
+      "status": "PASS",
+      "ms": 719
+    },
+    {
+      "step": "profile, edit profile, settings",
+      "status": "PASS",
+      "ms": 8244
+    },
+    {
+      "step": "change password validation",
+      "status": "PASS",
+      "ms": 616
+    },
+    {
+      "step": "logout returns to role selection",
+      "status": "PASS",
+      "ms": 83
+    },
+    {
+      "step": "parent dashboard + child detail + alerts",
+      "status": "PASS",
+      "ms": 7433
+    },
+    {
+      "step": "admin overview",
+      "status": "PASS",
+      "ms": 6327
+    },
+    {
+      "step": "admin approves pending teacher",
+      "status": "PASS",
+      "ms": 4767
+    },
+    {
+      "step": "admin creates course, assigns teacher, enrols students",
+      "status": "PASS",
+      "ms": 4987
+    },
+    {
+      "step": "admin audit log shows security events",
+      "status": "PASS",
+      "ms": 663
+    },
+    {
+      "step": "admin AI model status",
+      "status": "PASS",
+      "ms": 721
+    },
+    {
+      "step": "teacher just approved can now log in",
+      "status": "PASS",
+      "ms": 2398
+    },
+    {
+      "step": "server unreachable shows friendly error",
+      "status": "PASS",
+      "ms": 2576
+    },
+    {
+      "step": "mock mode is clearly labelled",
+      "status": "PASS",
+      "ms": 4823
+    }
+  ],
+  "consoleErrors": []
+}

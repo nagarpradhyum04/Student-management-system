@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.db
+# model binaries are downloaded by scripts/download_models.py (SHA-256 verified)
+ml_models/*.onnx
+# trained at startup / via /api/ml/risk/retrain
+ml_models/risk_model.joblib
+# test photos are downloaded by tests/conftest.py
+tests/fixtures/*.jpg
